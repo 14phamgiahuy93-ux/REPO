@@ -1,0 +1,107 @@
+5 5
+4627 14830 29162 24830 7581 
+7517 17330 19625 14289 13918 
+17436 25185 17921 24837 31420 
+30719 16623 1057 32762 7641 
+10990 16073 17498 22768 12611
+
+
+Tong dong: 
+Dong 1 :
+	Lon nhat: 29162
+	Lon nho: 4627
+	Tong: 81030
+Dong 2 :
+	Lon nhat: 19625
+	Lon nho: 7517
+	Tong: 72679
+Dong 3 :
+	Lon nhat: 31420
+	Lon nho: 17436
+	Tong: 116799
+Dong 4 :
+	Lon nhat: 32762
+	Lon nho: 1057
+	Tong: 88802
+Dong 5 :
+	Lon nhat: 22768
+	Lon nho: 10990
+	Tong: 79940
+Tong cot: 
+Cot 1 :
+	Lon nhat: 30719
+	Lon nho: 4627
+	Tong: 71289
+Cot 2 :
+	Lon nhat: 25185
+	Lon nho: 14830
+	Tong: 90041
+Cot 3 :
+	Lon nhat: 29162
+	Lon nho: 1057
+	Tong: 85263
+Cot 4 :
+	Lon nhat: 32762
+	Lon nho: 14289
+	Tong: 119486
+Cot 5 :
+	Lon nhat: 31420
+	Lon nho: 7581
+	Tong: 73171
+Tong cong: 439250
+Tong duong cheo chinh: 85251
+Tong duong cheo phu: 67404
+So lon nhat: 32762
+So nho nhat: 1057
+
+Tong dong: 
+Dong 1 :
+	Lon nhat: 29162
+	Lon nho: 4627
+	Tong: 81030
+Dong 2 :
+	Lon nhat: 19625
+	Lon nho: 7517
+	Tong: 72679
+Dong 3 :
+	Lon nhat: 31420
+	Lon nho: 17436
+	Tong: 116799
+Dong 4 :
+	Lon nhat: 32762
+	Lon nho: 1057
+	Tong: 88802
+Dong 5 :
+	Lon nhat: 22768
+	Lon nho: 10990
+	Tong: 79940
+Tong cot: 
+Cot 1 :
+	Lon nhat: 30719
+	Lon nho: 4627
+	Tong: 71289
+Cot 2 :
+	Lon nhat: 25185
+	Lon nho: 14830
+	Tong: 90041
+Cot 3 :
+	Lon nhat: 29162
+	Lon nho: 1057
+	Tong: 85263
+Cot 4 :
+	Lon nhat: 32762
+	Lon nho: 14289
+	Tong: 119486
+Cot 5 :
+	Lon nhat: 31420
+	Lon nho: 7581
+	Tong: 73171
+Tong cong: 439250
+Tong duong cheo chinh: 85251
+Tong duong cheo phu: 67404
+So lon nhat: 32762
+So nho nhat: 1057
+7517 17330 19625 14289 13918 
+17436 25185 17921 24837 31420 
+30719 16623 1057 32762 7641 
+10990 16073 17498 22768 12611 
